@@ -572,6 +572,102 @@ footer
     margin-top: 15px;
 }
 
+contact.html
+
+<html>
+    <head>
+        <title>Punjabi dhaba</title>
+        <link href="contact.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="header">
+            <div class="head-child1">
+                <a href="home.html">Home</a>
+            </div>
+            <div class="head-child1">
+                <a href="menu.html">Menu</a>
+            </div>
+            <div class="head-child1">
+                <a href="admin.html">Admin</a>
+            </div>
+            <div class="head-child1">
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <footer>
+            &copy;2026 [Meganath.G(26019301)]
+        </footer>
+        <br>
+        <h1 class="font-child">CONTACT US</h1>
+
+    <div class="parent">
+
+        <div class="font-child1">
+            <h2>Contact Information</h2>
+
+            <h3>Punjabi dhaba</h3>
+            <p>Family Restaurant</p>
+
+            <h3>Address</h3>
+            <p>Chennai, Tamil Nadu, India</p>
+
+            <h3>Phone</h3>
+            <p>+91 9710230130</p>
+
+            <h3>Email</h3>
+            <p>Punjabi dhaba Restaurant</p>
+
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday</p>
+            <p>10:00 AM - 4:00 PM</p>
+        </div>
+
+    </div>
+contact.css
+
+body
+{
+    background-image: linear-gradient(rgba(80, 79, 83, 0.65), rgba(96, 99, 98, 0.65)), url("back.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 70px;
+    padding-bottom: 25px;
+}
+
+.header
+{
+    display: flex;
+    border: 2px solid white;
+    padding: 18px;
+    background-color: rgb(117, 255, 168);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    justify-content: space-evenly;
+}
+
+a
+{
+    color: white;
+    text-decoration: none;
+}
+
+footer
+{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background: grey;
+    color: white;
+    padding: 8px;
+
+}
+
+
 
 ```
 
