@@ -1,0 +1,81 @@
+body
+{
+    background-image: linear-gradient(rgba(80, 79, 83, 0.65), rgba(96, 99, 98, 0.65)), url("back.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 70px;
+    padding-bottom: 25px;
+}
+
+.header
+{
+    display: flex;
+    border: 2px solid white;
+    padding: 18px;
+    background-color: rgb(117, 255, 168);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    justify-content: space-evenly;
+}
+
+a
+{
+    color: white;
+    text-decoration: none;
+}
+
+footer
+{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background: grey;
+    color: white;
+    padding: 8px;
+
+}
+
+
+
+
+.font-child1
+{
+    font-size: 65px;
+    color: white;
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.font-child2
+{
+    text-align: center;
+    color: white;
+    font-size: 22px;
+}
+
+.font-child3
+{
+    color: rgb(54, 255, 9);
+    text-align: center;
+    font-size: 30px;
+    margin: 20px;
+}
+
+.img1
+{
+    height: 350px;
+    width: 600px;
+    max-width: 90%;
+    object-fit: cover;
+    display: block;
+    margin: 25px auto;
+    border: 4px solid white;
+    
+}
